@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-Commerce Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>E-Commerce Pro</h1>
+  <input type="text" id="search" placeholder="Search products..." />
+  <select id="filter">
+    <option value="all">All</option>
+    <option value="clothing">Clothing</option>
+    <option value="electronics">Electronics</option>
+    <option value="accessories">Accessories</option>
+  </select>
+  <div class="icons">
+    🛒 Cart: <span id="cartCount">0</span> |
+    ❤️ Wishlist: <span id="wishCount">0</span>
+  </div>
+</header>
+
+<section class="products" id="productList"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
